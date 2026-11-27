@@ -26,7 +26,7 @@
 
 - 🎓 Cursando **Ciência da Computação**, com o objetivo de virar **Engenheiro de IA**
 - 🌐 Faço **sites modernos com IA** para negócios de Ji-Paraná e região
-- 🌱 Estudando agora: **algoritmos, Python e desenvolvimento fullstack**
+- 🌱 Estudando agora: **desenvolvimento fullstack**
 - 🌌 Curioso por **Computação Quântica** e **Astrofísica**
 - 🎮 Nas horas vagas: games, xadrez e violão
 - 📍 Ji-Paraná, Rondônia 🇧🇷
