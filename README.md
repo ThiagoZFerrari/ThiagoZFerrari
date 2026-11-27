@@ -43,39 +43,25 @@
 
 ---
 
-## 🚀 Projetos em destaque
+## 🚀 Projeto em destaque
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>💈 Halley Barbearia</h3>
-      <p>Site profissional para uma barbearia real de Ji-Paraná, com serviços, contato e visual moderno.</p>
-      <a href="https://github.com/ThiagoZFerrari/halley-barbearia">
-        <img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rio-181717?style=flat-square&logo=github" />
-      </a>
-      <!-- TROCAR: link do site no ar
-      <a href="https://LINK-DO-SITE"><img src="https://img.shields.io/badge/Ver%20site-36BCF7?style=flat-square&logo=googlechrome&logoColor=white" /></a>
-      -->
-    </td>
-    <td width="50%" valign="top">
-      <h3>🦸 Maratona Multiverso</h3>
-      <p>Checklist da maratona Marvel rumo a <i>Vingadores: Doutor Destino</i>, com conquistas e progresso salvo na nuvem.</p>
-      <a href="https://github.com/ThiagoZFerrari/maratona-destino">
-        <img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rio-181717?style=flat-square&logo=github" />
-      </a>
-      <!-- TROCAR: link do site no ar
-      <a href="https://LINK-DO-SITE"><img src="https://img.shields.io/badge/Ver%20site-36BCF7?style=flat-square&logo=googlechrome&logoColor=white" /></a>
-      -->
-    </td>
-  </tr>
-</table>
+<h3 align="center">🦸 Maratona Multiverso</h3>
+
+<p align="center">
+  Checklist da maratona Marvel rumo a <b><i>Vingadores: Doutor Destino</i></b> — ordem dos filmes e séries, onde assistir, conquistas e progresso salvo na nuvem.
+</p>
+
+<p align="center">
+  <a href="https://maratonamultiverso.com.br"><img src="https://img.shields.io/badge/Site%20no%20ar-36BCF7?style=flat-square&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://github.com/ThiagoZFerrari/maratona-destino"><img src="https://img.shields.io/badge/Ver%20c%C3%B3digo-181717?style=flat-square&logo=github" /></a>
+</p>
 
 ---
 
 ## 📊 Estatísticas
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ThiagoZFerrari&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&locale=pt-br" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ThiagoZFerrari&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&hide_rank=true&locale=pt-br" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThiagoZFerrari&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" />
 </p>
 
