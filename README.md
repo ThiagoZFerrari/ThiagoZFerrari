@@ -5,7 +5,7 @@
 
 <!-- ===== TEXTO DIGITANDO ===== -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+o+Thiago+%F0%9F%91%8B;Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o;Crio+sites+modernos+com+IA+%F0%9F%9A%80;Rumo+%C3%A0+Engenharia+de+IA+%F0%9F%A4%96;Curioso+por+Computa%C3%A7%C3%A3o+Qu%C3%A2ntica+e+Astrof%C3%ADsica+%F0%9F%8C%8C" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=800&lines=Ol%C3%A1%2C+eu+sou+o+Thiago+%F0%9F%91%8B;Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o;Crio+sites+modernos+com+IA+%F0%9F%9A%80;Rumo+%C3%A0+Engenharia+de+IA+%F0%9F%A4%96;Curioso+por+Computa%C3%A7%C3%A3o+Qu%C3%A2ntica+e+Astrof%C3%ADsica+%F0%9F%8C%8C" alt="Typing SVG" />
 </p>
 
 <!-- ===== BADGES DE CONTATO ===== -->
