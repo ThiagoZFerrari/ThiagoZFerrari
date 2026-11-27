@@ -10,7 +10,7 @@
 
 <!-- ===== BADGES DE CONTATO ===== -->
 <p align="center">
-  <a href="mailto:thiagozimermannferraripy@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=thiagozimermannferraripy@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <!-- TROCAR: coloque o link do seu site e descomente
   <a href="https://SEU-SITE-AQUI"><img src="https://img.shields.io/badge/Portf%C3%B3lio-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   -->
@@ -26,7 +26,7 @@
 
 - 🎓 Cursando **Ciência da Computação**, com o objetivo de virar **Engenheiro de IA**
 - 🌐 Faço **sites modernos com IA** para negócios de Ji-Paraná e região
-- 🌱 Estudando agora: **desenvolvimento fullstack**
+- 🌱 Estudando agora: **algoritmos, Python e desenvolvimento fullstack**
 - 🌌 Curioso por **Computação Quântica** e **Astrofísica**
 - 🎮 Nas horas vagas: games, xadrez e violão
 - 📍 Ji-Paraná, Rondônia 🇧🇷
